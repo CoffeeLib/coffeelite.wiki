@@ -1,6 +1,4 @@
 # Tutorials
 <details>
-<summary>Setting Up a New Project</summary>
-<br>
-Well, you asked for it!
+<summary>##Setting Up a New Project</summary>
 </details>
