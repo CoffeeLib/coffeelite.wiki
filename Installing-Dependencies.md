@@ -1,1 +1,6 @@
-.
+You need 3 dependencies for the Coffee library to work, build, and function in general. Make sure you are using a **Ubuntu or Debian** command line.
+
+## git
+To install git, run `sudo apt-get install git -y`. This will install all the commands needed for git to work.
+## npm and node.js
+To install npm, you need to have node.js installed. To install node, run `sudo apt-get install nodejs -y`. After, run `sudo apt-get install npm -y` to install npm.
