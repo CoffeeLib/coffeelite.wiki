@@ -1,6 +1,6 @@
 # Tutorials
-<details open>
-<summary>Want to ruin the surprise?</summary>
+<details>
+<summary>Setting Up a New Project</summary>
 <br>
 Well, you asked for it!
 </details>
