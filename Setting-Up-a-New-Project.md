@@ -5,10 +5,10 @@
 </tr>
 <tr>
 <td>Windows</td>
-<td>Because the tools in this library are mainly for Debian/Ubuntu, it is best to see Installing WSL.</td>
+<td>Instructions Soon</td>
 <tr>
 <td>Debian/Ubuntu</td>
-<td>Installing Dependencies</td>
+<td>Mainly supported platform. See Installing Dependencies</td>
 <tr>
 <td>MacOS</td>
 <td>Instructions Soon</td>
