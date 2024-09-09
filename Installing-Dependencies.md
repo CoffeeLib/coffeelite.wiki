@@ -12,6 +12,6 @@ To install npm, you need to have node.js installed. To install node, run `sudo a
 <th>Next</th>
 </tr>
 <tr>
-<td><a href="">Creating a New Project</a></td>
+<td><a href="https://github.com/CoffeeLib/coffeelite/wiki/Setting-Up-a-New-Project">Creating a New Project</a></td>
 <td>Cloning the Repository</td>
 </tr>
