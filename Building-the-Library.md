@@ -1,0 +1,1 @@
+Once you clone the repository, open the command line. **It should be a linux terminal (preferably WSL)**. Once the terminal is open, make sure your current directory is the root directory of your project (repo clone). Now just run the make or make detailed command in the terminal. This should build the library.
