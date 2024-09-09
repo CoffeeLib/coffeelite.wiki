@@ -5,7 +5,7 @@
 </tr>
 <tr>
 <td>Windows</td>
-<td>Installing WSL</td>
+<td>Because the tools in this library are mainly for Debian/Ubuntu, it is best to see Installing WSL.</td>
 <tr>
 <td>Debian/Ubuntu</td>
 <td>Installing Dependencies</td>
