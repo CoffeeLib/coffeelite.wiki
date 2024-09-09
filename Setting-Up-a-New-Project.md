@@ -5,3 +5,4 @@
 </tr>
 <tr>
 <td>Windows</td>
+<td>Installing WSL</td>
