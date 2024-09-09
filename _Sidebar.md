@@ -1,3 +1,6 @@
 # Tutorials
-> Setting Up a New Project
-* Wow
+<details open>
+<summary>Want to ruin the surprise?</summary>
+<br>
+Well, you asked for it!
+</details>
