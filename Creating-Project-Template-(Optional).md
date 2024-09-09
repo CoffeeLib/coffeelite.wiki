@@ -4,7 +4,6 @@ If you want to set up the base files quickly for your project, all you have to d
 <table>
 <tr>
 <th>Previous</th>
-<th>Next</th>
 </tr>
 <tr>
 <td><a href="https://github.com/CoffeeLib/coffeelite/wiki/Building-the-Library">Building the Library</a></td>
