@@ -5,4 +5,6 @@
 </summary>
 <br>
 <a href="https://github.com/CoffeeLib/coffeelite/wiki/Cloning-the-Repository">Cloning the Repository</a>
+<br>
+<a href="https://github.com/CoffeeLib/coffeelite/wiki/Installing-Packages">Installing Packages</a>
 </details>
