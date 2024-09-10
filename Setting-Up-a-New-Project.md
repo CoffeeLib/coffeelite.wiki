@@ -22,12 +22,12 @@
   </tr>
   <tr>
     <td>
-      <a>
+      <a href="https://github.com/CoffeeLib/coffeelite/wiki/Installing-Dependencies">
         <img src="https://github.com/user-attachments/assets/1eef7050-58b5-48f7-b861-ec4c63a2a658">
       </a>
     </td>
     <td>
-      MacOS (Not Currently Supported)
+      MacOS
     </td>
   </tr>
 </table>
