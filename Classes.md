@@ -1,6 +1,3 @@
-<h2></h2>
-The main class for coffeelite. Mainly used for drawing and displaying an image.
-
 <table>
 <tr>
 <th>Class</th>
