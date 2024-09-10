@@ -1,1 +1,1 @@
-[![HOME_BUTTON](https://github.com/user-attachments/assets/48817b72-28ff-4639-a105-5ab2a5e1f70d)]()
+[![HOME_BUTTON](https://github.com/user-attachments/assets/48817b72-28ff-4639-a105-5ab2a5e1f70d)](https://github.com/CoffeeLib/coffeelite/wiki/)
