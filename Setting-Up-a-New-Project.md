@@ -1,14 +1,4 @@
 <table>
 <tr>
-<th>Platform</th>
-<th>Starting Point</th>
+<td>[![WINDOWS](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Unofficial_Windows_logo_variant_-_2002%E2%80%932012_%28Multicolored%29.svg/272px-Unofficial_Windows_logo_variant_-_2002%E2%80%932012_%28Multicolored%29.svg.png)]()
 </tr>
-<tr>
-<td>Windows</td>
-<td>Instructions Soon</td>
-<tr>
-<td>Debian/Ubuntu</td>
-<td>Mainly supported platform. See <a href="https://github.com/CoffeeLib/coffeelite/wiki/Installing-Dependencies">Installing Dependencies.</a></td>
-<tr>
-<td>MacOS</td>
-<td>Instructions Soon</td>
