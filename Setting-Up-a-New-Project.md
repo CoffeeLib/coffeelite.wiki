@@ -3,5 +3,5 @@
 
 <table>
 <tr>
-<td><img src="https://github.com/user-attachments/assets/2c1c4660-c939-4bb5-a808-87df04a575c8"></td>
+<td><img src="https://github.com/user-attachments/assets/2c1c4660-c939-4bb5-a808-87df04a575c8" onclick=""></td>
 </table>
