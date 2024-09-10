@@ -1,1 +1,1 @@
-[![WINDOWS|32x32](https://img.icons8.com/?size=120&id=17854&format=png)]()
+[![WINDOWS|32x32](https://github.com/user-attachments/assets/d260edcb-87de-4c37-8ec5-8acabf8d73e0)]()
