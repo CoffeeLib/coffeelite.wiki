@@ -1,1 +1,2 @@
-[![WINDOWS|32x32](https://github.com/user-attachments/assets/d260edcb-87de-4c37-8ec5-8acabf8d73e0)]()
+[![WINDOWS|32x32](https://github.com/user-attachments/assets/6601675e-c1e5-436f-bbab-8f0da76f2189)]()
+![ubuntu]()
