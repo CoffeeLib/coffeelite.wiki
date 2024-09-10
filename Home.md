@@ -2,9 +2,9 @@ Welcome to the CoffeeLite wiki!
 
 <table>
 <tr>
-<th>Tutorial</th>
+<th>Tutorials</th>
 </tr>
 <tr>
-<td><a>Setting Up a New Project</a></td>
+<td><a href="https://github.com/CoffeeLib/coffeelite/wiki/Setting-Up-a-New-Project">Setting Up a New Project</a></td>
 </tr>
 </table>
