@@ -16,4 +16,6 @@ Welcome to the CoffeeLite wiki!
 <th>Documentation</th>
 </tr>
 <tr>
-<td><a href="
+<td><a href="https://github.com/CoffeeLib/coffeelite/wiki/Classes">Classes</a></td>
+</tr>
+</table>
