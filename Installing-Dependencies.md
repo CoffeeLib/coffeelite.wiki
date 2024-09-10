@@ -1,5 +1,8 @@
 You need 3 dependencies for the Coffee library to work, build, and function in general. Make sure you are using a **Ubuntu or Debian** command line.
 
+## MacOS Instructions
+While it will not be covered in this tutorial, it is required to set up a Ubuntu/Debian Virtual Machine on your Mac. After, you may continue the following steps in the Virtual Machine.
+
 ## git
 To install git, run `sudo apt-get install git -y`. This will install all the commands needed for git to work.
 ## npm and node.js
