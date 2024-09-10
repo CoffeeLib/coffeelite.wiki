@@ -1,3 +1,3 @@
 Welcome to the CoffeeLite wiki!
 
-![image](https://github.com/user-attachments/assets/00743c91-eeb1-4fe5-af97-beeca63bfe16)
+[<img src="https://gist.github.com/cxmeel/0dbc95191f239b631c3874f4ccf114e2/raw/SERVICE-icon.svg" alt="Get it on SERVICE" height="32" />](https://example.com/...)
