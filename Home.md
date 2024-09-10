@@ -2,5 +2,5 @@ Welcome to the CoffeeLite wiki!
 
 <table>
 <tr>
-<td>
+<td>Click</td>
 </tr>
