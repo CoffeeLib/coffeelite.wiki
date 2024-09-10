@@ -17,5 +17,10 @@
   </a>
 </td>
 </tr>
+<tr>
+<td>Windows</td>
+<td>Ubuntu/Debian</td>
+<td>MacOS</td>
+</tr>
 </table>
 
