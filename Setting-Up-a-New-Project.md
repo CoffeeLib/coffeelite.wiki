@@ -7,7 +7,7 @@
       </a>
     </td>
     <td>
-      Windows
+      Windows (Not Currently Supported)
     </td>
   </tr>
   <tr>
@@ -27,7 +27,7 @@
       </a>
     </td>
     <td>
-      MacOS
+      MacOS (Not Currently Supported)
     </td>
   </tr>
 </table>
